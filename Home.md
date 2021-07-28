@@ -10,7 +10,7 @@ W and S for up and down.
 What vars, constants and functions are needed?:
 
 Variables:
-playerYpos, playerSize(Const), playerYspeed (Only Y axis will be needed since the player only needs to move up/down)  
+playerYpos, playerSize(Const), playerYspeed, playerXpos(Const) (Only Yspeed will be needed since the player only needs to move up/down)  
 gameRun = true // this is for running game and game over 
 
 Array:
