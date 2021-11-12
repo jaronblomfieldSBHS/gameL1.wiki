@@ -1,11 +1,11 @@
 What is the game:
-A Flappy bird like game.
+A Flappy bird like game, where the player must avoid incoming obstacles/enemies.
 
 How do you win/lose:
 There is no way to win, you just survive for as long as possible. To lose you die by colliding with other objects.
 
 What keys are used to play:
-W and S for up and down.
+W for up .
 
 What vars, constants and functions are needed?:
 
@@ -14,7 +14,7 @@ playerYpos, playerSize(Const), playerYspeed, playerXpos(Const) (Only Yspeed will
 gameRun = true // this is for running game and game over 
 
 Array:
-Enemies (old muliple objects for enemy info) 
+Enemies (old multiple objects for enemy info) 
 
 Object:  
 enemy 
@@ -49,6 +49,8 @@ moveEnemies
 //forEach loop through enemies array moving changing x and y pos (edit needed) 
 // if touching player then set gamerun to false 
 
+drawText
+// puts text on screen for lose & score
 colorRect 
 // draws rectangle gets x,y,w,h, color  
 
